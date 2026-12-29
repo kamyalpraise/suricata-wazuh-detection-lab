@@ -32,7 +32,7 @@ alert tcp any any -> $HOME_NET any (msg:"LAB TEST - possible port scan (SYN)"; f
 | EICAR test string | Defender / Wazuh | Defender did not block it in my setup (see findings) |
 
 **Custom ICMP rule firing**
-![Suricata ICMP alert](suricata-icmp-alert.png)
+![Suricata ICMP alert](https://github.com/kamyalpraise/suricata-wazuh-detection-lab/blob/main/screenshots/Suricata-icmp-alert.png)
 
 **Port scan from Kali detected**
 ![Suricata port scan alert](suricata-port-scan.png)
