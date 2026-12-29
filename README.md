@@ -35,16 +35,16 @@ alert tcp any any -> $HOME_NET any (msg:"LAB TEST - possible port scan (SYN)"; f
 ![Suricata ICMP alert](https://github.com/kamyalpraise/suricata-wazuh-detection-lab/blob/main/screenshots/Suricata-icmp-alert.png)
 
 **Port scan from Kali detected**
-![Suricata port scan alert](suricata-port-scan.png)
+![Suricata port scan alert](https://github.com/kamyalpraise/suricata-wazuh-detection-lab/blob/main/screenshots/suricata-port-scan.png)
 
 **Suricata events received in Wazuh**
-![Wazuh Suricata events](wazuh-suricata-events.png)
+![Wazuh Suricata events](https://github.com/kamyalpraise/suricata-wazuh-detection-lab/blob/main/screenshots/wazuh-suricata-events.png)
 
 **Windows agent connected**
-![Agent active](wazuh-agent-active.png)
+![Agent active](https://github.com/kamyalpraise/suricata-wazuh-detection-lab/blob/main/screenshots/wazuh-agent-active.png)
 
 **Sysmon alerts from the Windows machine**
-![Sysmon alerts](wazuh-sysmon-alerts.png)
+![Sysmon alerts](https://github.com/kamyalpraise/suricata-wazuh-detection-lab/blob/main/screenshots/wazuh-sysmon-alerts.png)
 
 ## Findings
 - **My ICMP rule is too broad.** It alerts on all ICMP, including routine IPv6 neighbour discovery between the VMs, so it generates noise. A better rule would match only echo requests, or only specific sources.
